@@ -33,11 +33,10 @@ section{padding:60px 0}
 .slot span{color:var(--sub)}
 .tag{display:inline-block;font-size:12px;font-weight:700;color:#4d5d12;background:#e3edb5;border-radius:6px;padding:2px 8px;margin-bottom:8px}
 
-.hb{background:var(--paper);padding:8px 0 40px}
-.hb .tbox{background:var(--ink);color:var(--white);border-radius:18px;padding:26px 22px 28px}
-.hb .hh{font-size:clamp(18px,5vw,22px);font-weight:800;line-height:1.5;letter-spacing:-.02em}
-.hb .hp{text-wrap:balance;margin-top:16px;font-size:clamp(15px,4vw,16.5px);line-height:1.85;color:#e3e5f6}
-.hb .hp b{color:var(--white);font-weight:800}
+.hb2 .hh{font-size:clamp(18px,5vw,22px);font-weight:800;line-height:1.5;letter-spacing:-.02em}
+.hb2 .hp{text-wrap:balance;margin-top:16px;font-size:clamp(15px,4vw,16.5px);line-height:1.85;color:#e3e5f6}
+.hb2 .hp b{color:var(--cta);font-weight:800}
+.hb2{padding-bottom:44px;margin-bottom:0}
 .road .tl li.goal b{font-size:clamp(20px,5.6vw,26px)}
 /* 스크롤 모션: 절제 — 제목·묶음은 조용히 떠오르고, 형광펜은 그어지고, 로드맵 선은 스크롤을 따라 내려갑니다 */
 @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
@@ -194,18 +193,14 @@ mark{background:linear-gradient(#ffe45c,#ffe45c) no-repeat left center/100% 100%
 .gap .hs .gn{color:#d6d9f1}
 .gap .gcap{margin-top:8px;font-size:13px;color:var(--sub)}
 </style>
-<section class="hb">
+<section class="road">
   <div class="in">
-    <div class="tbox">
+    <div class="hb2">
       <p class="hh">고등 영어를 가르치기에,<br>중등 영어를 어떻게<br>시작해야 하는지 압니다.</p>
       <p class="hp"><b>그로우는 중등부뿐 아니라 고등부까지 운영하고 있습니다.</b></p>
       <p class="hp">고등학생들에게 어떤 영어 실력이 필요한지 알기에, 중학교에 입학하기 전부터 무엇을, 어떤 순서로 공부해야 할지 설계합니다.</p>
     </div>
-  </div>
-</section>
-<section class="road">
-  <div class="in">
-    
+        
         <h2 class="h2">예비중부터 고등까지,<br>거꾸로 설계합니다</h2>
     <p class="dir">고등을 목표로 놓고,<br>예비중부터 아래에서 위로 올라갑니다.</p>
     <ol class="tl">
@@ -597,7 +592,7 @@ dialog::backdrop{background:rgba(20,22,58,.58)}
   var d=document.documentElement;
   if(!d.classList.contains("js"))return;
   try{
-    var sel=[".h2",".why blockquote",".why .tip",".road .tl li",".cards > *",".three > *",".steps2 ol > li",".hb .tbox",".end h2",".end p"];
+    var sel=[".h2",".why blockquote",".why .tip",".road .tl li",".cards > *",".three > *",".steps2 ol > li",".hb2",".end h2",".end p"];
     var els=Array.prototype.slice.call(document.querySelectorAll(sel.join(",")));
     els.forEach(function(el){
       el.setAttribute("data-a","");
