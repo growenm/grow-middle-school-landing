@@ -41,9 +41,9 @@ section{padding:60px 0}
 .top{background:var(--white);padding:14px 22px 10px}
 .top img{height:56px;width:auto;margin:0 auto}
 .hero{background:var(--ink);color:var(--white);padding:52px 0 60px}
-.hero .a{display:block;font-size:clamp(24px,6.6vw,32px);font-weight:800;color:var(--cta);letter-spacing:-.03em}
-.hero h1{font-weight:800;line-height:1.2;margin-top:12px;font-size:clamp(38px,10.6vw,62px)}
-.hero .scene{margin-top:24px;font-size:clamp(17px,4.4vw,20px);line-height:1.7;color:#e3e5f6;max-width:28em}
+.hero .a{display:block;font-size:clamp(15px,4.1vw,18px);font-weight:600;color:var(--cta);letter-spacing:-.02em}
+.hero h1{font-weight:800;line-height:1.25;margin-top:12px;font-size:clamp(30px,8.4vw,48px)}
+.hero .scene{margin-top:20px;font-size:clamp(16px,4.2vw,19px);line-height:1.8;color:#e3e5f6;max-width:28em}
 .duo{margin-top:30px}
 .duo{display:flex;flex-direction:column}
 .duo .cls{background:#2c3270;border-radius:18px;padding:18px 20px 22px;display:grid;gap:6px}
@@ -66,22 +66,37 @@ section{padding:60px 0}
 <header class="top"><img src="logo.jpg" alt="그로우영수학원 GROW WITH US"></header>
 <section class="hero">
   <div class="in">
-    <span class="a">수업 시간엔 끄덕이는데,</span>
-    <h1>시험지 앞에선<br>멈춥니다.</h1>
-    <p class="scene">알아들은 척 수업을 따라가다,<br>시험지를 받고서야 모르는 게 드러납니다.</p>
-    <div class="duo" role="img" aria-label="같은 문장이 수업 시간에는 알겠다고 느껴지지만, 시험지에서는 흩어진 단어로 나와 답을 쓰지 못하는 예시">
-      <div class="cls">
-        <span class="lb">수업 시간</span>
-        <p class="en">I haven't read the book that you recommended yet.</p>
-        <span class="ok"><i>✓</i>아, 알겠다</span>
+    <span class="a">교과서 본문도 외우고, 기출문제도 풀었는데</span>
+    <h1>이번 영어 시험,<br>왜 어려웠을까요?</h1>
+    <p class="scene">배운 문장은 해석할 수 있지만,<br>처음 보는 문장은 해석하지 못한다면?<br>영어를 공부하는 방법부터 점검해야 합니다.</p>
+    <div class="cmp">
+      <div class="c1">
+        <span class="lb">교과서에서 공부한 문장</span>
+        <p class="en">The book that I bought yesterday was interesting.</p>
+        <span class="ok">✓ 외우기도 하고 해석도 잘했어요.</span>
       </div>
-      <div class="flow" aria-hidden="true"><svg width="22" height="30" viewBox="0 0 22 30" fill="none"><path d="M11 3v21M4 17l7 8 7-8" stroke="#c6dc3c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>수업을 듣고 난 뒤 본 시험</span></div>
-      <div class="sheet">
-        <div class="hd"><span>시험지</span><span>어순 배열 · 예시</span></div>
-        <p class="ko">나는 네가 추천해 준 책을 아직 읽지 않았다.</p>
-        <div class="wd"><span>recommended</span><span>I</span><span>the book</span><span>haven't read</span><span>that</span><span>you</span><span>yet</span></div>
-        <div class="ln">정답</div>
+      <div class="ar" aria-hidden="true"><svg width="16" height="20" viewBox="0 0 16 20" fill="none"><path d="M8 2v14M2.5 11 8 17l5.5-6" stroke="#575b7e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div class="c2">
+        <div class="hd"><b>중학교 영어 시험</b><span>예시 문항</span></div>
+        <p class="q">다음 중 어법상 틀린 문장의 개수는?</p>
+        <ul class="ch">
+          <li>(a) The girl who lives next door is my friend.</li>
+          <li>(b) The movie which we watched it yesterday was exciting.</li>
+          <li>(c) I know a boy whose father is a scientist.</li>
+          <li>(d) The books that are on the desk belong to me.</li>
+          <li>(e) The man who I met him yesterday was kind.</li>
+        </ul>
+        <div class="ans"><span>① 1개</span><span>② 2개</span><span>③ 3개</span><span>④ 4개</span><span>⑤ 5개</span></div>
       </div>
+      <p class="cap">문장을 외운 아이와 문법을 이해한 아이의 차이.</p>
+    </div>
+  </div>
+</section>
+<section class="turn">
+  <div class="in">
+    <div class="tbox">
+      <p class="th">시험 범위를 공부하는 것과<br>영어 실력을 쌓는 것은 다릅니다.</p>
+      <p class="tk">그로우는 두 가지 모두 놓치지 않습니다.</p>
     </div>
   </div>
 </section>
@@ -204,6 +219,7 @@ mark{background:linear-gradient(#ffe45c,#ffe45c) no-repeat left center/100% 100%
         </g>
       </svg>
     </figure>
+    <p class="cn">*교육과정의 난이도를 설명하기 위한 개념도입니다.</p>
     <p class="bridge">고등의 계단,<br>그로우가 완만하게 만듭니다</p>
     <h3>그래서 고등에서 거꾸로 설계합니다</h3>
     <p class="dir">고등을 목표로 놓고,<br>예비중부터 아래에서 위로 올라갑니다.</p>
@@ -445,13 +461,31 @@ mark{background:linear-gradient(#ffe45c,#ffe45c) no-repeat left center/100% 100%
 .end h2{font-size:clamp(30px,8.2vw,44px);line-height:1.25;font-weight:800}
 .end p{margin-top:22px;font-size:clamp(17px,4.4vw,20px);color:#e3e5f6;line-height:1.75}
 .end .btn{margin-top:34px;border:0}
+.cmp{margin-top:30px;background:var(--white);color:var(--ink);border-radius:22px;padding:14px}
+.cmp .c1{background:var(--ink2);color:var(--white);border-radius:14px;padding:16px 16px 18px;display:grid;gap:8px}
+.cmp .lb{font-size:13px;font-weight:600;color:var(--mute)}
+.cmp .en{font-family:Georgia,"Times New Roman",serif;font-size:clamp(16px,4.4vw,19px);font-weight:700;line-height:1.5}
+.cmp .ok{font-size:14px;font-weight:700;color:var(--cta)}
+.cmp .ar{display:flex;justify-content:center;padding:8px 0}
+.cmp .c2{background:#f1f0f4;border:1px solid var(--line);border-radius:14px;padding:16px}
+.cmp .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:13px;color:var(--sub)}
+.cmp .hd b{font-size:15px;color:var(--ink)}
+.cmp .q{margin-top:10px;font-size:15px;font-weight:800;line-height:1.5}
+.cmp .ch{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px;font-family:Georgia,"Times New Roman",serif;font-size:clamp(13.5px,3.6vw,15px);line-height:1.5}
+.cmp .ans{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:4px;font-size:clamp(11.5px,3.2vw,13px);font-weight:700;color:var(--sub)}
+.cmp .cap{margin-top:12px;text-align:center;font-weight:800;font-size:clamp(14px,3.8vw,16px);line-height:1.5}
+.turn{background:var(--paper);padding:40px 0 8px}
+.turn .tbox{background:var(--ink);color:var(--white);border-radius:18px;padding:24px 22px}
+.turn .th{font-size:clamp(18px,5vw,22px);font-weight:800;line-height:1.5;letter-spacing:-.02em}
+.turn .tk{margin-top:12px;font-size:clamp(14.5px,3.9vw,16px);font-weight:600;color:var(--cta)}
+.road .cn{margin-top:8px;font-size:10.5px;line-height:1.5;color:rgba(185,189,224,.55)}
 .end p.biz{margin-top:26px;font-size:clamp(8px,calc((100vw - 44px)/34.6),12px);line-height:1.4;color:var(--mute);white-space:nowrap;text-align:center;letter-spacing:-.02em}
 /* 스크롤 모션: 절제 — 제목·묶음은 조용히 떠오르고, 형광펜은 그어지고, 로드맵 선은 스크롤을 따라 내려갑니다 */
 @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
-.js .hero .a,.js .hero h1,.js .hero .scene,.js .hero .duo{animation:rise 1s cubic-bezier(.2,.7,.2,1) both}
+.js .hero .a,.js .hero h1,.js .hero .scene,.js .hero .cmp{animation:rise 1s cubic-bezier(.2,.7,.2,1) both}
 .js .hero h1{animation-delay:.12s}
 .js .hero .scene{animation-delay:.3s}
-.js .hero .duo{animation-delay:.5s}
+.js .hero .cmp{animation-delay:.5s}
 .js [data-a]{opacity:0;transform:translateY(16px);transition:opacity .9s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform .9s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
 .js [data-a].vis{opacity:1;transform:none}
 .js mark{background-size:0% 100%;transition:background-size .9s cubic-bezier(.3,.6,.2,1) .35s}
